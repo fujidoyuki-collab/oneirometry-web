@@ -833,8 +833,8 @@ body.home-page .home-summary { display: none !important; }
 /* Prologue viewport fit: shrink stage first; allow overflow for accessibility. */
 body.home-page main {
   box-sizing: border-box;
-  height: calc(100vh - 90px - env(safe-area-inset-bottom));
-  height: calc(100dvh - 90px - env(safe-area-inset-bottom));
+  height: calc(100vh - 104px - env(safe-area-inset-bottom));
+  height: calc(100dvh - 104px - env(safe-area-inset-bottom));
   padding-bottom: 8px;
 }
 body.home-page #view {
@@ -847,8 +847,8 @@ body.home-page .prologue-poem { flex: none; margin: 0 0 4px; padding: 4px; gap: 
 body.home-page .home-coordinate {
   display: flex;
   flex-direction: column;
-  flex: 1 0 auto;
-  min-height: 0;
+  flex: 1 0 0;
+  min-height: min-content;
   margin: 0;
   padding: 8px 10px;
 }
@@ -862,7 +862,7 @@ body.home-page .home-swipe {
 body.home-page .home-diamonds { flex: none; margin: 2px 0; }
 body.home-page .coordinate-row { flex: none; padding: 5px 0; }
 body.home-page main { overflow-y: auto; overscroll-behavior-y: contain; }
-body.home-page .home-coordinate { flex-basis: 0; }
+body.home-page .home-swipe { touch-action: pan-y; }
 @media (max-height: 480px) {
   body.home-page main { height: auto; padding-bottom: calc(120px + env(safe-area-inset-bottom)); overflow: visible; }
   body.home-page #view { height: auto; }
